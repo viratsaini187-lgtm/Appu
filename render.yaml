@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: appu
+    env: static
+    branch: main
+    repo: https://github.com/viratsaini187-lgtm/Appu
+    rootDir: .
+    # Static site: Render serves index.html at /, style.css and script.js as-is.
